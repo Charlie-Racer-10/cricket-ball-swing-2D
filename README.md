@@ -17,7 +17,7 @@ Rearranging and simplifying thus gives us:
 
 $$ s=\frac{\rho AC_s l^2}{4m} $$
 
-This holds an interesting property of cricket ball swings: the sideways displacement of the cricket ball does not depend on the forward velocity of the bowled cricket ball. Rather it depends on the distance bowled squared as well as the swing coefficient $C_s$. the swing coefficient itself also depends on:
+This holds an interesting property of cricket ball swings: the sideways displacement of the cricket ball does not directly depend on the forward velocity of the bowled cricket ball. Rather it depends on the distance bowled squared as well as the swing coefficient $C_s$. the swing coefficient itself also depends on:
 Ball speed, Ball orientation, Ball condition, "Turbulence" in the air.
 
 Here are some some trajectories formed with different swing coefficients:
