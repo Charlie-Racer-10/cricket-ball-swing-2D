@@ -1,5 +1,7 @@
 # cricket-ball-swing-2D
-Developed a simple 2D object-oriented Python simulation translating aerodynamic swing equations into multi-trajectory plots across varying swing coefficients. This project was inspired by a masterclass I attended at Girton College, University of Cambridge, where I participated in the engineering taster session and met Dr. Sam Grimshaw for the first time. One of the topics he covered in the session was cricket ball swing aerodynamics. This project aimed at producing a plan view of cricket ball swing trajectories with a simplified model of what Dr. Sam Grimshaw and Aaron Briggs talks about in his paper "A review and reassessment on the aerodynamics of cricket ball swings". 
+Developed a simple 2D object-oriented Python simulation translating aerodynamic swing equations into multi-trajectory plots across varying swing coefficients. 
+
+This project was inspired by a masterclass I attended at Girton College, University of Cambridge, where I participated in the engineering taster session and met Dr. Sam Grimshaw for the first time. One of the topics he covered in the session was cricket ball swing aerodynamics. This project aimed at producing a plan view of cricket ball swing trajectories with a simplified model of what Dr. Sam Grimshaw and Aaron Briggs talks about in his paper "A review and reassessment on the aerodynamics of cricket ball swings". 
 
 In order for swing to occur, there must be a sideways force to act on the ball and cause it to accelerate sideways. This sideways displacement can be represented as:
 
@@ -24,4 +26,6 @@ Here are some some trajectories formed with different swing coefficients:
 
 <img width="1162" height="285" alt="Screenshot 2026-12-05 at 16 59 02" src="https://github.com/user-attachments/assets/5121c6b9-4082-4356-b744-7a44a1541763" />
 
+I plan on developing this project further in a different repository, this time as an AQA Extended Project Qualification Artefact project.
 
+This project was created using Python, NumPy and Matplotlib.
