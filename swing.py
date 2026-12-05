@@ -32,6 +32,7 @@ class Trajectory:
         yTrans = (x*np.sin(angle)) + (y*np.cos(angle))
         return (xTrans), (yTrans + c)
 
+fig, ax = plt.subplots()
 
 #Multiple balls with different swing coefficients or other variables
 
@@ -48,11 +49,14 @@ balls = [ball0, ball1, ball2, ball3, ball4, ball5]
 
 for ball in balls:
     x_ball, y_ball = ball.equation()
-    plt.plot(x_ball, y_ball, label=f"Cs = {ball.Cs}")
+    ax.plot(x_ball, y_ball, label=f"Cs = {ball.Cs}")
 
-plt.xlim(0,20)
-plt.ylim(-1.5,1.5)
+ax.set_aspect("equal")
+ax.set_xlim(0,20)
+ax.set_ylim(-1.5,1.5)
 
-plt.legend()
+ax.set_title("Cricket Ball Swing Trajectories Determined by Swing Coefficients")
+
+fig.legend()
 
 plt.show()
