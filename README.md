@@ -24,7 +24,9 @@ Ball speed, Ball orientation, Ball condition, "Turbulence" in the air.
 
 Here are some some trajectories formed with different swing coefficients:
 
-<img width="1162" height="285" alt="Screenshot 2026-12-05 at 16 59 02" src="https://github.com/user-attachments/assets/5121c6b9-4082-4356-b744-7a44a1541763" />
+<img width="1193" height="251" alt="Screenshot 2026-12-05 at 19 00 07" src="https://github.com/user-attachments/assets/deaebb47-7734-427d-b53d-83030ed3db42" />
+<img width="128" height="141" alt="Screenshot 2026-12-05 at 19 00 25" src="https://github.com/user-attachments/assets/b04c88e8-dec2-4d7d-a55f-3344236db181" />
+
 
 I plan on developing this project further in a different repository, this time as an AQA Extended Project Qualification Artefact project.
 
