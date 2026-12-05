@@ -9,7 +9,7 @@ Substituting Newton's second law into the equation thus gives us:
 
 $$ s=\frac{F}{2m}t^2 $$
 
-Since there is a constant forward velocity of the ball, $t=\frac{l}{v}$ where $l$ is the distance bowled. The sideways force, F, can also be written as $F=\frac{1}{2}\rho Av^2C_s$. Substituting both values into the displacement formula gives:
+Since there is a constant forward velocity of the ball, $t=\frac{l}{v}$ where $l$ is the distance bowled. The sideways force, $F$, can also be written as $F=\frac{1}{2}\rho Av^2C_s$. Substituting both values into the displacement formula gives:
 
 $$ s=\frac{\rho Av^2C_s}{4m}\times\frac{l^2}{v^2} $$
 
